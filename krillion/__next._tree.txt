@@ -1,5 +1,5 @@
 :HL["/_next/static/css/9341492248cdebbb.css","style"]
 :HL["/noillirk-logo.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"slug","t":"c","k":"krillion","s":["_not-found","_global-error","challenge","embed","eraly-game","eurollion","farflung-game","football-krillion","gd-krillion","kegillion","medical-krillion","multiplayer","play","robots.txt","room","sitemap.xml","xmasillion"]},"h":65600,"c":"$Q2"}]]
-0:{"b":"YXjxumN3_3uIlW034_NVK","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"slug","t":"c","k":"krillion","s":["_not-found","_global-error","challenge","embed","eraly-game","eurollion","farflung-game","football-krillion","fortillion","gd-krillion","kegillion","medical-krillion","multiplayer","play","robots.txt","room","sitemap.xml","xmasillion"]},"h":65600,"c":"$Q2"}]]
+0:{"b":"u5aPQJ1VrCKQXsnmtUwlF","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
