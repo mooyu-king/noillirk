@@ -76,3 +76,58 @@ body>main{width:100%;height:100%;max-width:none;padding:0;position:relative}
 #setup-form .topic-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 #setup-form .avatar-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
 #setup-form .topic-grid .choice-icon{flex-basis:auto}
+
+/* 窄屏结算采用实际触控尺寸，保持游戏视口的 16:9 比例。 */
+@media (max-width: 700px), (max-height: 500px) and (pointer: coarse) {
+  #app:has(.recap-game) {
+    width: min(100%, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    transform: translate(-50%, -50%);
+  }
+  .recap-game {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    overflow: hidden;
+  }
+  .recap-game .toolbar {
+    height: auto;
+    min-height: 48px;
+    padding: 2px 8px;
+    gap: 5px;
+  }
+  .recap-game .toolbar button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .recap-game .play-layout {
+    height: auto;
+    min-height: 0;
+    grid-template-columns: 24% minmax(0, 1fr);
+    padding: 0;
+    gap: 0;
+  }
+  .recap-game .visual-column {
+    overflow: hidden;
+  }
+  .recap-game .scene-label, .recap-game .crowd-label {
+    display: none;
+  }
+  .recap-game .panel {
+    height: 100%;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 10px 12px;
+    border-radius: 0;
+  }
+  .recap-game .result-score {
+    font-size: 36px;
+  }
+  .recap-game h2 {
+    font-size: 20px;
+  }
+  .recap-list li {
+    min-height: 44px;
+  }
+}
