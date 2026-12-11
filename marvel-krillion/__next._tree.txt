@@ -1,0 +1,6 @@
+:HL["/_next/static/css/3827f3150952c6b5.css","style"]
+:HL["/_next/static/css/fc1256dd1420c488.css","style"]
+:HL["/noillirk-logo.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"marvel-krillion","h":64,"c":"$Q2"}]]
+0:{"b":"X33qm9WF7NiQlJxcrJa8V","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,12 +1,12 @@
 2:"$Sreact.fragment"
-3:I[2332,[],""]
-4:I[5066,[],""]
+3:I[4573,[],""]
+4:I[3014,[],""]
 f:"ViewportBoundary"
-10:I[6825,[],"$f"]
+10:I[4371,[],"$f"]
 11:"MetadataBoundary"
-12:I[6825,[],"$11"]
+12:I[4371,[],"$11"]
 13:"$Sreact.suspense"
-14:I[2860,[],"IconMark"]
+14:I[3561,[],"IconMark"]
 6:X
 6:C
 7:X
@@ -53,10 +53,10 @@ f:"ViewportBoundary"
 </article>
 8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","main",null,{"id":"main","className":"wrap","dangerouslySetInnerHTML":{"__html":"$9"}}],"$La"],["$Lb","$Lc"],"$Ld"]}],"p":"$@e","v":null,"s":"$7"}}]]
 1:[["children",{"s":"fortillion","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fortillion — Play Free Online Fortnite Trivia"}],["$","meta","1",{"name":"description","content":"Play Fortillion free online. Learn to keep a reliable fallback while you hunt for uncommon answers across ten timed Fortnite trivia prompts."}],["$","meta","2",{"name":"keywords","content":"Fortillion,Fortnite Rare trivia,uncommon Fortnite answers"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://noillirk.co/fortillion/"}],["$","meta","5",{"property":"og:title","content":"Fortillion — Play Free Online Fortnite Trivia"}],["$","meta","6",{"property":"og:description","content":"Play Fortillion free online. Learn to keep a reliable fallback while you hunt for uncommon answers across ten timed Fortnite trivia prompts."}],["$","meta","7",{"property":"og:url","content":"https://noillirk.co/fortillion/"}],["$","meta","8",{"property":"og:image","content":"https://noillirk.co/images/fortillion-cover.webp"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"675"}],["$","meta","11",{"property":"og:image:alt","content":"Fortillion title above an illustrated floating island, storm sky and quiz tiles"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Fortillion — Play Free Online Fortnite Trivia"}],["$","meta","15",{"name":"twitter:description","content":"Play Fortillion free online. Learn to keep a reliable fallback while you hunt for uncommon answers across ten timed Fortnite trivia prompts."}],["$","meta","16",{"name":"twitter:image","content":"https://noillirk.co/images/fortillion-cover.webp"}],["$","link","17",{"rel":"icon","href":"/favicon.ico","sizes":"32x32"}],["$","link","18",{"rel":"icon","href":"/noillirk-icon-48.png","type":"image/png","sizes":"48x48"}],["$","link","19",{"rel":"icon","href":"/noillirk-logo.svg","type":"image/svg+xml","sizes":"any"}],["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L14","21",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$7"}},"a":"$@16","u":"$@17","b":"YwyJboj7z-sXl-UP0r_B7"}
-18:"static/chunks/app/fortillion/page-78406c9ba09dc71d.js"
-19:I[4632,["145","$18"],""]
-1a:I[6825,[],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fortillion — Play Free Online Fortnite Trivia"}],["$","meta","1",{"name":"description","content":"Play Fortillion free online. Learn to keep a reliable fallback while you hunt for uncommon answers across ten timed Fortnite trivia prompts."}],["$","meta","2",{"name":"keywords","content":"Fortillion,Fortnite Rare trivia,uncommon Fortnite answers"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://noillirk.co/fortillion/"}],["$","meta","5",{"property":"og:title","content":"Fortillion — Play Free Online Fortnite Trivia"}],["$","meta","6",{"property":"og:description","content":"Play Fortillion free online. Learn to keep a reliable fallback while you hunt for uncommon answers across ten timed Fortnite trivia prompts."}],["$","meta","7",{"property":"og:url","content":"https://noillirk.co/fortillion/"}],["$","meta","8",{"property":"og:image","content":"https://noillirk.co/images/fortillion-cover.webp"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"675"}],["$","meta","11",{"property":"og:image:alt","content":"Fortillion title above an illustrated floating island, storm sky and quiz tiles"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Fortillion — Play Free Online Fortnite Trivia"}],["$","meta","15",{"name":"twitter:description","content":"Play Fortillion free online. Learn to keep a reliable fallback while you hunt for uncommon answers across ten timed Fortnite trivia prompts."}],["$","meta","16",{"name":"twitter:image","content":"https://noillirk.co/images/fortillion-cover.webp"}],["$","link","17",{"rel":"icon","href":"/favicon.ico","sizes":"32x32"}],["$","link","18",{"rel":"icon","href":"/noillirk-icon-48.png","type":"image/png","sizes":"48x48"}],["$","link","19",{"rel":"icon","href":"/noillirk-logo.svg","type":"image/svg+xml","sizes":"any"}],["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L14","21",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$7"}},"a":"$@16","u":"$@17","b":"X33qm9WF7NiQlJxcrJa8V"}
+18:"static/chunks/app/fortillion/page-e5c27c80c3452819.js"
+19:I[3789,["145","$18"],""]
+1a:I[4371,[],"OutletBoundary"]
 :HL["/_next/static/css/83464c8563b37049.css","style"]
 :HL["/_next/static/css/3df3aa79e8ac6c9d.css","style"]
 a:["$","$L19",null,{"src":"/gd-art/player.js","strategy":"afterInteractive"}]
