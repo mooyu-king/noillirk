@@ -1,24 +1,47 @@
-import {questions,DATA_VERSION} from './data.mjs';
-export {questions,DATA_VERSION};
+import { questions, DATA_VERSION, SCORE_BANDS } from './data.mjs?v=20261211';
+export { questions, DATA_VERSION, SCORE_BANDS };
 export const ROUNDS=7,SECONDS=25;
-export const normalize=value=>String(value??'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,'').replace(/[-_]/g,' ').replace(/\s+/g,' ').trim();
+const DAY_MS = 86_400_000;
+export const normalize=value=>String(value??'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’‘']/g,'').replace(/[\p{Dash_Punctuation}_]/gu,' ').replace(/\s+/g,' ').trim();
 export function lookup(question,value){const key=normalize(value);return key?question.answers.find(a=>[a.label,...a.aliases].some(x=>normalize(x)===key))||null:null;}
-export function tier(score){return score===0?'No echo':score<30?'Surface':score<60?'Drifter':score<85?'Rare find':score<100?'Deep discovery':'Trench treasure';}
+export function tier(score){return SCORE_BANDS[score]??'No echo';}
 export function hash(text){let n=2166136261;for(const c of text)n=Math.imul(n^c.charCodeAt(0),16777619);return n>>>0;}
-export function pickQuestions(mode,date=new Date(),seed=Date.now(),seen=[]){
- let n=hash(mode==='daily'?`${DATA_VERSION}:${date.toISOString().slice(0,10)}`:String(seed));
- const rand=()=>{n^=n<<13;n^=n>>>17;n^=n<<5;return(n>>>0)/4294967296;};
- const pool=[...questions];for(let i=pool.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
- if(mode!=='daily')pool.sort((a,b)=>Number(seen.includes(a.id))-Number(seen.includes(b.id)));
- return pool.slice(0,ROUNDS);
+
+function shuffle(items, seed) {
+  let state = hash(String(seed)) || 1;
+  const shuffled = [...items];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    state ^= state << 13;
+    state ^= state >>> 17;
+    state ^= state << 5;
+    const j = Math.floor((state >>> 0) / 4294967296 * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled;
+}
+
+export function pickQuestions(mode, date = new Date(), seed = Date.now(), seen = []) {
+  if (mode === 'daily') {
+    const pool = shuffle(questions, DATA_VERSION);
+    const day = Math.floor(date.getTime() / DAY_MS);
+    const offset = ((day * ROUNDS) % pool.length + pool.length) % pool.length;
+    const selection = Array.from({ length: ROUNDS }, (_, i) => pool[(offset + i) % pool.length]);
+    return shuffle(selection, `${DATA_VERSION}:${day}`);
+  }
+  const recency = new Map(seen.map((id, index) => [id, index]));
+  return shuffle(questions, seed)
+    .sort((a, b) => (recency.get(a.id) ?? -1) - (recency.get(b.id) ?? -1))
+    .slice(0, ROUNDS);
 }
 export function createRun(mode='practice',date=new Date(),seed=Date.now(),seen=[]){return {mode,date:date.toISOString().slice(0,10),questions:pickQuestions(mode,date,seed,seen),index:0,phase:'question',deadline:date.getTime()+SECONDS*1000,results:[],score:0};}
 export function remaining(run,now=Date.now()){return Math.max(0,Math.ceil((run.deadline-now)/1000));}
-export function answer(run,input,now=Date.now(),finish=false){
+export function answer(run,input,now=Date.now(),{finish=false,draft=''}={}){
  if(run.phase!=='question')return {run,status:'locked'};
- const match=lookup(run.questions[run.index],input),expired=now>=run.deadline;
- if(!match&&!expired&&!finish)return {run,status:normalize(input)?'unlisted':'empty'};
- const result={question:run.questions[run.index],input:String(input).trim(),label:match?.label||null,score:match?.score||0,reason:match?'matched':expired?'timeout':normalize(input)?'unlisted':'empty'};
+ const expired=now>=run.deadline;
+ const submitted=expired?draft:input;
+ const match=lookup(run.questions[run.index],submitted);
+ if(!match&&!expired&&!finish)return {run,status:normalize(submitted)?'unlisted':'empty'};
+ const result={question:run.questions[run.index],input:String(submitted??'').trim(),label:match?.label||null,score:match?.score||0,reason:match?'matched':expired?'timeout':normalize(submitted)?'unlisted':'empty'};
  return {status:'revealed',run:{...run,phase:'reveal',score:run.score+result.score,results:[...run.results,result]}};
 }
 export function nextRound(run,now=Date.now()){
