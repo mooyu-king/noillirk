@@ -5,7 +5,7 @@ export const DATA_VERSION = 'rare-dive-editorial-v2';
 export const SCORE_BANDS = Object.freeze({ 10: 'Surface', 30: 'Drifter', 60: 'Rare find', 85: 'Deep discovery', 100: 'Trench treasure' });
 const bandPoints = Object.keys(SCORE_BANDS).map(Number).reverse();
 
-function make(id, prompt, category, items) {
+export function make(id, prompt, category, items) {
   const answers = items.split(';').map(item => {
     const [names, value] = item.split(':');
     const [label, ...aliases] = names.split('|');

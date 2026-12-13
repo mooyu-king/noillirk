@@ -1,4 +1,5 @@
-import { questions, DATA_VERSION, SCORE_BANDS } from './data.mjs?v=20261211';
+import { questions, DATA_VERSION, SCORE_BANDS } from './data.mjs?v=20261214';
+import { dailySlots } from './daily-slots.mjs?v=20261214';
 export { questions, DATA_VERSION, SCORE_BANDS };
 export const ROUNDS=7,SECONDS=25;
 const DAY_MS = 86_400_000;
@@ -26,7 +27,9 @@ export function pickQuestions(mode, date = new Date(), seed = Date.now(), seen =
     const day = Math.floor(date.getTime() / DAY_MS);
     const offset = ((day * ROUNDS) % pool.length + pool.length) % pool.length;
     const selection = Array.from({ length: ROUNDS }, (_, i) => pool[(offset + i) % pool.length]);
-    return shuffle(selection, `${DATA_VERSION}:${day}`);
+    const deck = shuffle(selection, `${DATA_VERSION}:${day}`);
+    const slots = dailySlots[date.toISOString().slice(0, 10)];
+    return slots ? deck.map((q, i) => slots[i + 1] ?? q) : deck;
   }
   const recency = new Map(seen.map((id, index) => [id, index]));
   return shuffle(questions, seed)
