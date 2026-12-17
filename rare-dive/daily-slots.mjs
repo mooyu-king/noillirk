@@ -1,4 +1,4 @@
-import { make } from './data.mjs?v=20261217';
+import { make } from './data.mjs?v=20261218';
 
 // UTC 日期与原题单从 1 开始的题位。分档为本站编辑估计。
 export const dailySlots = {
@@ -43,5 +43,17 @@ export const dailySlots = {
       "Abbey Road|Abbey Rd|Abbey Rd.:10;The Beatles|White Album|The White Album|Beatles|The Beatles (White Album)|The Beatles (The White Album):10;Sgt. Pepper’s Lonely Hearts Club Band|Sgt Peppers Lonely Hearts Club Band|Sergeant Peppers Lonely Hearts Club Band|Sgt. Pepper|Sgt Pepper|Sgt Peppers|Sgt. Peppers|Sergeant Pepper|Sergeant Peppers:10;Let It Be:30;Revolver:30;Rubber Soul:30;Help!|Help:30;Yellow Submarine:60;A Hard Day’s Night|Hard Days Night:60;Magical Mystery Tour|MMT:60;Please Please Me|PPM:85;With the Beatles:85;Beatles for Sale|The Beatles for Sale:100"),
     6: make("rd261217-languages", "Pick a spoken language in India’s Eighth Schedule whose English name does not end in -an, -ish or -ese.", "LANGUAGE",
       "Hindi:10;Tamil:10;Bengali|Bangla:10;Urdu:10;Punjabi|Panjabi:30;Telugu:30;Gujarati:30;Marathi:30;Sanskrit|Samskrit:30;Malayalam:30;Kannada:60;Nepali:60;Kashmiri|Koshur:60;Odia|Oriya:60;Sindhi:60;Manipuri|Meitei|Meetei:85;Konkani:85;Bodo|Boro:85;Santali|Santhali:85;Maithili:85;Dogri:100"),
+  },
+  '2026-12-18': {
+    1: make("rd261218-vowels", "Enter a full English name from the UN member list that starts and ends with A, E, I, O or U.", "GEOGRAPHY",
+      "Australia:10;India:10;Argentina:10;Austria:10;Indonesia:30;Ukraine:30;Albania:30;Algeria:30;Armenia:30;United States of America:60;Angola:60;Estonia:60;Uganda:60;Ethiopia:60;Andorra:60;Eritrea:85;Antigua and Barbuda|Antigua & Barbuda:85;Equatorial Guinea:85;Eswatini:85;United Republic of Tanzania:100"),
+    4: make("rd261218-duel", "Which combat or racket sport had one-on-one bouts or singles matches at the Paris 2024 Olympics?", "SPORT",
+      "Tennis|Lawn tennis|Tennis singles|Singles tennis:10;Boxing|Olympic boxing:10;Table tennis|Ping pong|Pingpong|Table tennis singles:30;Badminton|Badminton singles:30;Wrestling|Freestyle wrestling|Greco-Roman wrestling|Greco Roman:60;Fencing|Olympic fencing:60;Judo|Olympic judo:85;Taekwondo|Tae kwon do|Taekwon do|Tae kwondo:100"),
+    5: make("rd261218-isles", "Which island is among the ten largest in the Mediterranean Sea by land area?", "GEOGRAPHY",
+      "Sicily|Sicilia:10;Sardinia|Sardegna:10;Crete|Kriti|Krete:10;Cyprus|Kypros|Kıbrıs|Kibris:30;Corsica|Corse:30;Mallorca|Majorca:60;Rhodes|Rodos|Rhodos:60;Lesbos|Lesvos:85;Euboea|Evia|Evvia|Euboia|Evia Island:85;Chios|Khios|Hios:100"),
+    6: make("rd261218-nineties", "In which 1990s feature film did Julia Roberts play a character other than herself?", "FILM",
+      "Pretty Woman:10;Notting Hill:10;Runaway Bride|The Runaway Bride:10;My Best Friend’s Wedding|My Best Friend Wedding:30;Hook:30;Stepmom|Step Mom:30;Sleeping with the Enemy|Sleeping with Enemy:30;The Pelican Brief|Pelican Brief:60;Flatliners|Flat Liners:60;Dying Young:60;Conspiracy Theory:60;Michael Collins:60;Mary Reilly:85;I Love Trouble:85;Something to Talk About:85;Everyone Says I Love You:85;Prêt-à-Porter|Ready to Wear|Pret a Porter (Ready to Wear)|Ready to Wear (Pret a Porter):100"),
+    7: make("rd261218-fishing", "Which English-language main series Pokémon game for Game Boy, Color or Advance lets you fish with an Old Rod?", "GAMES",
+      "Red|Pokemon Red|Red Version|Pokemon Red Version:10;Blue|Pokemon Blue|Blue Version|Pokemon Blue Version:10;Yellow|Pokemon Yellow|Yellow Version|Pokemon Yellow Version|Pokemon Yellow Version Special Pikachu Edition|Yellow Special Pikachu Edition|Special Pikachu Edition:10;Gold|Pokemon Gold|Gold Version|Pokemon Gold Version:30;Silver|Pokemon Silver|Silver Version|Pokemon Silver Version:30;Emerald|Pokemon Emerald|Emerald Version|Pokemon Emerald Version:30;Ruby|Pokemon Ruby|Ruby Version|Pokemon Ruby Version:60;Sapphire|Pokemon Sapphire|Sapphire Version|Pokemon Sapphire Version:60;FireRed|Pokemon FireRed|FireRed Version|Pokemon FireRed Version|Fire Red|Pokemon Fire Red|Pokemon Fire Red Version|Fire Red Version:85;Crystal|Pokemon Crystal|Crystal Version|Pokemon Crystal Version:85;LeafGreen|Pokemon LeafGreen|LeafGreen Version|Pokemon LeafGreen Version|Leaf Green|Pokemon Leaf Green|Pokemon Leaf Green Version|Leaf Green Version:100"),
   },
 };
