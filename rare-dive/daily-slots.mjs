@@ -1,4 +1,4 @@
-import { make } from './data.mjs?v=20261218';
+import { make } from './data.mjs?v=20261219';
 
 // UTC 日期与原题单从 1 开始的题位。分档为本站编辑估计。
 export const dailySlots = {
@@ -55,5 +55,15 @@ export const dailySlots = {
       "Pretty Woman:10;Notting Hill:10;Runaway Bride|The Runaway Bride:10;My Best Friend’s Wedding|My Best Friend Wedding:30;Hook:30;Stepmom|Step Mom:30;Sleeping with the Enemy|Sleeping with Enemy:30;The Pelican Brief|Pelican Brief:60;Flatliners|Flat Liners:60;Dying Young:60;Conspiracy Theory:60;Michael Collins:60;Mary Reilly:85;I Love Trouble:85;Something to Talk About:85;Everyone Says I Love You:85;Prêt-à-Porter|Ready to Wear|Pret a Porter (Ready to Wear)|Ready to Wear (Pret a Porter):100"),
     7: make("rd261218-fishing", "Which English-language main series Pokémon game for Game Boy, Color or Advance lets you fish with an Old Rod?", "GAMES",
       "Red|Pokemon Red|Red Version|Pokemon Red Version:10;Blue|Pokemon Blue|Blue Version|Pokemon Blue Version:10;Yellow|Pokemon Yellow|Yellow Version|Pokemon Yellow Version|Pokemon Yellow Version Special Pikachu Edition|Yellow Special Pikachu Edition|Special Pikachu Edition:10;Gold|Pokemon Gold|Gold Version|Pokemon Gold Version:30;Silver|Pokemon Silver|Silver Version|Pokemon Silver Version:30;Emerald|Pokemon Emerald|Emerald Version|Pokemon Emerald Version:30;Ruby|Pokemon Ruby|Ruby Version|Pokemon Ruby Version:60;Sapphire|Pokemon Sapphire|Sapphire Version|Pokemon Sapphire Version:60;FireRed|Pokemon FireRed|FireRed Version|Pokemon FireRed Version|Fire Red|Pokemon Fire Red|Pokemon Fire Red Version|Fire Red Version:85;Crystal|Pokemon Crystal|Crystal Version|Pokemon Crystal Version:85;LeafGreen|Pokemon LeafGreen|LeafGreen Version|Pokemon LeafGreen Version|Leaf Green|Pokemon Leaf Green|Pokemon Leaf Green Version|Leaf Green Version:100"),
+  },
+  '2026-12-19': {
+    2: make("rd261219-yaki", "Name a Japanese food or cooking method written as one word ending in YAKI.", "FOOD",
+      "Teriyaki:10;Takoyaki:10;Sukiyaki:10;Okonomiyaki:30;Teppanyaki:30;Taiyaki:30;Dorayaki:30;Tamagoyaki:60;Monjayaki:60;Kushiyaki:60;Robatayaki:60;Kabayaki:60;Shioyaki:85;Ikayaki:85;Imagawayaki|obanyaki|oobanyaki|taikoyaki:85;Akashiyaki:85;Ningyoyaki|ningyouyaki:100"),
+    3: make("rd261219-b-capital", "Which national capital in Europe or the Americas starts with B in English? Federal cities count.", "GEOGRAPHY",
+      "Berlin:10;Brussels|Bruxelles|Brussel:10;Buenos Aires:10;Budapest:30;Brasília|Brasilia DF:30;Bogotá|Bogota DC|Bogota D.C.:30;Bucharest|București:60;Bern|Berne:60;Belgrade|Beograd:60;Bratislava:85;Bridgetown:85;Belmopan:85;Basseterre:100"),
+    4: make("rd261219-cascades", "Which of the 13 volcanic centers on the USGS map of Cascade eruptions over the past 4,000 years can you name?", "GEOGRAPHY",
+      "Mount St. Helens|Mount Saint Helens|Mount St Helens|Mt St Helens|Mt. St. Helens|Mt St. Helens|Mt. St Helens|Mt Saint Helens|Mt. Saint Helens|St. Helens|St Helens|Saint Helens:10;Mount Rainier|Rainier|Mt Rainier|Mt. Rainier|Tahoma:10;Mount Hood|Hood|Mt Hood|Mt. Hood:10;Mount Shasta|Shasta|Mt Shasta|Mt. Shasta:30;Mount Baker|Baker|Mt Baker|Mt. Baker:30;Mount Adams|Adams|Mt Adams|Mt. Adams:30;Crater Lake|Crater Lake Caldera|Mount Mazama|Mt Mazama|Mt. Mazama|Mazama:60;Lassen Peak|Lassen|Mount Lassen|Mt Lassen|Mt. Lassen:60;Three Sisters|The Three Sisters|South Sister|Middle Sister|North Sister|3 Sisters:60;Mount Jefferson|Jefferson|Mt Jefferson|Mt. Jefferson:85;Glacier Peak|Glacier Peak Volcano:85;Newberry Volcano|Newberry|Newberry Caldera:85;Medicine Lake Volcano|Medicine Lake|Medicine Lake Caldera:100"),
+    5: make("rd261219-iliad", "Name one of the nine Greek heroes in the draw to face Hector in Iliad Book 7. Specify which Ajax.", "MYTHOLOGY",
+      "Odysseus|Ulysses|Odysseus of Ithaca:10;Agamemnon|King Agamemnon:10;Ajax the Greater|Greater Ajax|Ajax the Great|Great Ajax|Telamonian Ajax|Ajax son of Telamon|Ajax of Salamis|Ajax the Elder|Aias the Greater|Ajax Greater:30;Diomedes|Diomedes son of Tydeus|Diomed:30;Ajax the Lesser|Lesser Ajax|Little Ajax|Locrian Ajax|Ajax son of Oileus|Ajax of Locris|Aias the Lesser|Ajax Lesser:60;Idomeneus|Idomeneus of Crete:60;Meriones:85;Thoas|Thoas son of Andraemon:85;Eurypylus|Eurypylos|Eurypylus son of Euaemon:100"),
   },
 };

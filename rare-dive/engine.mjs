@@ -1,5 +1,5 @@
-import { questions, DATA_VERSION, SCORE_BANDS } from './data.mjs?v=20261218';
-import { dailySlots } from './daily-slots.mjs?v=20261218';
+import { questions, DATA_VERSION, SCORE_BANDS } from './data.mjs?v=20261219';
+import { dailySlots } from './daily-slots.mjs?v=20261219';
 export { questions, DATA_VERSION, SCORE_BANDS };
 export const ROUNDS=7,SECONDS=25;
 const DAY_MS = 86_400_000;
