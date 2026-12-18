@@ -86,3 +86,5 @@ main.arc-page{display:block;padding:0 0 16px;width:min(1080px,94%);margin:0 auto
 @media(prefers-reduced-motion:reduce){.arc-marquee>span{animation:none}}
 
 .arc-page .arc-lead p{text-align:left}.arc-news{position:relative;inset:auto;z-index:1;flex-direction:row;max-height:66px}.arc-header{position:relative!important;inset:auto!important}.arc-page .arc-copy p{text-align:left}.arc-page .arc-lead a{display:inline-flex;align-items:center;min-height:44px}.arc-drill .arc-next{min-height:44px}.arc-player.arc-full{overflow:auto}.arc-marquee>span{min-width:200%}.arc-header nav a{min-height:44px;display:flex;align-items:center}
+
+.arc-drill button,.arc-tools button,.arc-header summary,.arc-faq summary{min-height:44px}.arc-header details[open] nav{max-height:65dvh;overflow:auto}.arc-window iframe{border:0}.arc-cards a{overflow-wrap:anywhere}

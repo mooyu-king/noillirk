@@ -1,5 +1,5 @@
 (()=>{
- const data=[{"title":"Doomsday Quiz","path":"/doomsday-quiz/","cover":"/arcade/doomsday-quiz/doomsdayquiz-flight.webp","source":"https://doomsdayquiz.games","hook":"Turn a familiar clue into a precise name","drill":[["name","A clue asks who plays the role. Which kind of answer fits?","Performer","Character","0","Look for the name in the cast list."],["format","The question asks for a team. Enter what?","A film title","The team name","1","Read the noun that follows which."]]}],host=location.hostname,home=()=>location.pathname==='/',select=s=>document.querySelector(s)
+ const data=[{"title":"Gym Krillion","path":"/gym-krillion/","cover":"/arcade/gym-krillion/gymkrillion-cat.webp","source":"https://gymkrillion.online","entry":"/play/","hook":"Identify the item before you type","drill":[["gear","Which word names something that holds a kit?","Gym bag","Locker room","0","A bag travels with the player. A locker room is a place."],["time","Which answer names an instrument, rather than a duration?","One minute","Stopwatch","1","A stopwatch measures the interval."]]},{"title":"Liftillion","path":"/liftillion/","cover":"/arcade/liftillion/gymkrillion-panda.webp","source":"https://gymkrillion.online","entry":"/play-lift/","hook":"Know the part before naming the lift","drill":[["parts","Which term names a removable load?","Plate","Press","0","A plate is an object. A press describes a movement."],["surface","Which word describes a place to lift?","Collar","Platform","1","A platform describes the surface beneath the equipment."]]},{"title":"Doomsday Quiz","path":"/doomsday-quiz/","cover":"/arcade/doomsday-quiz/doomsdayquiz-flight.webp","source":"https://doomsdayquiz.games","entry":"/play/","hook":"Turn a familiar clue into a precise name","drill":[["name","A clue asks who plays the role. Which kind of answer fits?","Performer","Character","0","Look for the name in the cast list."],["format","The question asks for a team. Enter what?","A film title","The team name","1","Read the noun that follows which."]]}],host=location.hostname,home=()=>location.pathname==='/',select=s=>document.querySelector(s)
  const el=(tag,c,html)=>{const x=document.createElement(tag);x.className=c;x.innerHTML=html;return x}
  const links=data.map(g=>'<a href="'+g.path+'">'+g.title+'</a>').join('')
  const cards=data.map(g=>'<a href="'+g.path+'"><img loading="lazy" width="160" height="90" alt="'+g.title+' game cover" src="'+g.cover+'"><span><b>'+g.title+'</b><small>'+g.hook+'</small></span><span aria-hidden="true">↗</span></a>').join('')
@@ -53,10 +53,11 @@
  open.onclick=()=>{
  stop();frame?.remove();delete player.dataset.ready
  frame=document.createElement('iframe');frame.title=current.title;frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin'
- frame.src=current.source+'/play/';box.classList.add('arc-running');open.hidden=true;back.hidden=false;box.append(frame);msg.textContent='Opening game…';box.scrollIntoView({block:'center',behavior:'instant'})
+ frame.src=current.source+(open.dataset.entry||current.entry||'/play/');delete open.dataset.entry;box.classList.add('arc-running');open.hidden=true;back.hidden=false;box.append(frame);msg.textContent='Opening game…';box.scrollIntoView({block:'center',behavior:'instant'})
  timer=setInterval(()=>frame?.contentWindow?.postMessage('check-game',current.source),350)
  deadline=setTimeout(()=>{reset();msg.textContent='The game did not respond. Try again or open the official site.';open.querySelector('span').textContent='Try again'},22000)
  }
+ const daily=select('#arc-daily');if(daily)daily.onclick=()=>{open.dataset.entry='/play-daily/';open.click()}
  back.onclick=reset
  zoom.onclick=async()=>{if(document.fullscreenElement){await document.exitFullscreen();return}
  if(player.classList.contains('arc-full'))player.classList.remove('arc-full')
