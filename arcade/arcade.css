@@ -20,7 +20,7 @@
 .arc-news>div{overflow:hidden;flex:1;min-width:0}
 .arc-news .arc-track,.arc-group{display:flex;width:max-content;align-items:center;flex:none}
 .arc-track{animation:arc-loop 100s linear infinite}
-.arc-group{gap:42px;padding-right:42px;min-width:100%;justify-content:space-around}
+.arc-group{gap:42px;padding-right:42px;min-width:0;justify-content:flex-start}
 .arc-group a{white-space:nowrap;min-height:44px;display:flex;align-items:center;color:inherit;text-decoration:none;font:600 14px system-ui}
 @keyframes arc-loop{0%,4%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .arc-news.arc-pause .arc-track,.arc-track:focus-within{animation-play-state:paused}
@@ -88,3 +88,20 @@ main.arc-page{display:block;padding:0 0 16px;width:min(1080px,94%);margin:0 auto
 .arc-page .arc-lead p{text-align:left}.arc-news{position:relative;inset:auto;z-index:1;flex-direction:row;max-height:66px}.arc-header{position:relative!important;inset:auto!important}.arc-page .arc-copy p{text-align:left}.arc-page .arc-lead a{display:inline-flex;align-items:center;min-height:44px}.arc-drill .arc-next{min-height:44px}.arc-player.arc-full{overflow:auto}.arc-marquee>span{min-width:200%}.arc-header nav a{min-height:44px;display:flex;align-items:center}
 
 .arc-drill button,.arc-tools button,.arc-header summary,.arc-faq summary{min-height:44px}.arc-header details[open] nav{max-height:65dvh;overflow:auto}.arc-window iframe{border:0}.arc-cards a{overflow-wrap:anywhere}
+
+.arc-news,.updates[aria-label="Game updates"],.game-updates.shell{background:linear-gradient(110deg,#891838,#a51a32 60%,#04513f)!important;color:#fff!important}
+.arc-news a,.game-updates.shell .updates-group a,.updates .updates-group a{color:white!important;font-weight:750}
+.arc-news>b{padding:6px 9px;background:#ffe478;color:#311225;border-radius:9px;animation:holiday-lift 2.2s ease-in-out infinite}
+.arc-news .arc-track{animation:arc-loop 100s linear infinite}
+.arc-news .arc-group a:first-child,.updates-group a[href="/siege-krillion/"] b{display:inline-flex;align-items:center}
+.updates-group a[href="/siege-krillion/"] b{background:#ffe478;color:#311225;font:800 12px/1 system-ui;padding:6px 8px;margin-right:6px;border-radius:8px;animation:holiday-lift 2.2s ease-in-out infinite}
+.game-updates.shell #pause-updates{color:white;background:#164d40}
+@media(prefers-reduced-motion:reduce){.updates-group a[href="/siege-krillion/"] b{animation:none}.arc-news .arc-track{animation:none}.arc-news>div{overflow-x:auto}}
+@media(max-width:700px),(max-height:480px){.arc-page .arc-window.arc-running{aspect-ratio:auto;height:75dvh}}
+.arc-news.arc-pause .arc-track,.arc-news .arc-track:focus-within{animation-play-state:paused!important}
+@keyframes holiday-lift{0%,15%,100%{transform:translateY(0)}7%{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.arc-news>b{animation:none}}
+.arc-page .arc-window.arc-running{aspect-ratio:16/9;height:auto}
+.arc-player.arc-full .arc-window.arc-running,.arc-player:fullscreen .arc-window.arc-running{aspect-ratio:auto}
+.arc-header details nav,.arc-extra nav{max-height:60svh;overflow:auto}
+.arc-cards>div>a{min-width:0}.arc-cards a img{aspect-ratio:16/9;object-fit:cover}
