@@ -1,4 +1,4 @@
-import { make } from './data.mjs?v=20261222';
+import { make } from './data.mjs?v=20261223';
 
 // UTC 日期与原题单从 1 开始的题位。分档为本站编辑估计。
 export const dailySlots = {
@@ -90,5 +90,13 @@ export const dailySlots = {
       "Starman|star man:10;Ziggy Stardust|ziggy star dust:10;Five Years|5 years|five yrs|5 yrs:30;Moonage Daydream|moon age daydream|moonage day dream:30;Suffragette City|suffragete city:30;Rock 'n' Roll Suicide|rock and roll suicide|rock & roll suicide|rocknroll suicide|rock n roll suicide (bowie)|rock and roll suicide!:60;Lady Stardust|lady star dust:60;Soul Love|soullove:60;Hang On to Yourself|hang onto yourself|hang on to your self|hang on to yourself!:85;Star:85;It Ain't Easy|it aint easy (davies)|it aint easy davies|it aint easy!:100"),
     6: make("rd261222-workspace", "Name an app in the eight-item list introducing Google Workspace in Google's October 2020 launch post.", "TECH",
       "Gmail|google mail|g mail|google gmail|gmail app:10;Drive|google drive|gdrive|g drive:10;Docs|google docs|google documents|google doc|documents|gdocs|g docs:30;Sheets|google sheets|google spreadsheets|google sheet|spreadsheets|gsheets|g sheets:30;Slides|google slides|google slide|google presentations|gslides|g slides:60;Calendar|google calendar|gcal|g cal|gcalendar|g calendar:60;Meet|google meet|google meets|meet app|hangouts meet|google hangouts meet|gmeet|g meet:85;Chat|google chat|chat app|hangouts chat|google hangouts chat|gchat|g chat:100"),
+  },
+  '2026-12-23': {
+    1: make("rd261223-canada", "Canada has ten provinces and three territories. Name any one of the thirteen.", "WORLD",
+      "Ontario|ON|Ont:10;Quebec|QC|PQ:10;British Columbia|BC|B.C.:30;Alberta|AB|Alta:30;Nova Scotia|NS:30;Manitoba|MB:60;Saskatchewan|SK|Sask:60;Yukon|YT|Yukon Territory:60;New Brunswick|NB:60;Newfoundland and Labrador|NL|Newfoundland & Labrador|Newfoundland Labrador:85;Prince Edward Island|PEI|PE|P.E.I.:85;Nunavut|NU:85;Northwest Territories|NT|NWT|North West Territories|N.W.T.:100"),
+    4: make("rd261223-scientists", "Name an SI derived unit named for a person. Give the unit name, not its symbol or a prefix.", "SCIENCE",
+      "newton|newtons:10;watt|watts:10;joule|joules:10;volt|volts:30;hertz:30;pascal|pascals:30;ohm|ohms:30;degree Celsius|degrees Celsius|celsius:30;tesla|teslas:60;coulomb|coulombs:60;farad|farads:60;weber|webers:60;henry|henries|henrys:85;siemens:85;becquerel|becquerels:85;gray|grays:85;sievert|sieverts:100"),
+    7: make("rd261223-diamond", "Name one of the nine defensive positions on a baseball field. Use a standard position name or abbreviation.", "SPORT",
+      "Pitcher|P|starting pitcher|relief pitcher:10;Catcher|C:10;First baseman|first base|1B|1st base|firstbaseman|1st baseman:30;Shortstop|short stop|SS:30;Second baseman|second base|2B|2nd base|2nd baseman:60;Third baseman|third base|3B|3rd base|3rd baseman:60;Center fielder|centre fielder|center field|centre field|CF|centerfielder:60;Left fielder|left field|LF|leftfielder:85;Right fielder|right field|RF|rightfielder:100"),
   },
 };
