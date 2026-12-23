@@ -1,4 +1,4 @@
-import { draw, points, rating } from './rules.mjs';
+import { draw, points, rating } from './rules.mjs?v=20261224';
 const el = id => document.getElementById(id);
 const form = document.querySelector('form');
 const storageKey = 'year-archive.daily.v1';

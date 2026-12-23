@@ -1,5 +1,29 @@
 import { records } from './bank.mjs';
 
+// Only replace scheduled UTC slots after the original shuffle. Numeric practice seeds stay unchanged.
+const dailyRecords = {
+  '2026-12-24': {
+  "0": [
+    1955,
+    "Finland joins the United Nations. Which year is on its membership record?",
+    "Finland was one of sixteen countries admitted on 14 December.",
+    "https://www.un.org/en/about-us/member-states"
+  ],
+  "2": [
+    2017,
+    "Emma Stone wins Best Actress for La La Land. In which year did the Oscar ceremony take place?",
+    "She won at the 89th Academy Awards for playing Mia opposite Ryan Gosling.",
+    "https://www.oscars.org/oscars/ceremonies/2017"
+  ],
+  "5": [
+    1985,
+    "Michael Jordan wins the NBA Rookie of the Year award. Which year did that season end?",
+    "Jordan was drafted in 1984 and won the award at the end of his first NBA season.",
+    "https://www.nba.com/news/history-season-review-1984-85"
+  ]
+}
+};
+
 export function draw(seed) {
   // 复用 Rare Dive 的日期散列与洗牌算法，独立维护年份题库。
   let state = 2166136261;
@@ -12,7 +36,8 @@ export function draw(seed) {
     const j = Math.floor((state >>> 0) / 4294967296 * (i + 1));
     [deck[i], deck[j]] = [deck[j], deck[i]];
   }
-  return deck.slice(0, 7);
+  const slots = Object.hasOwn(dailyRecords, seed) ? dailyRecords[seed] : null;
+  return deck.slice(0, 7).map((record, index) => slots?.[index] ?? record);
 }
 
 export function points(year, guess) {
