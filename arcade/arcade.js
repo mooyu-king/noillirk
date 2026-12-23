@@ -1,5 +1,5 @@
 (()=>{
- const data=[{"title":"Siege Krillion","path":"/siege-krillion/","cover":"/winter/noillirk-siege-krillion-cover.webp","source":"https://siegekrillion.net","entry":"/partner/","hook":"The score desk"},{"title":"Gym Krillion","path":"/gym-krillion/","cover":"/arcade/gym-krillion/gymkrillion-cat.webp","source":"https://gymkrillion.online","entry":"/play/","hook":"Identify the item before you type","drill":[["gear","Which word names something that holds a kit?","Gym bag","Locker room","0","A bag travels with the player. A locker room is a place."],["time","Which answer names an instrument, rather than a duration?","One minute","Stopwatch","1","A stopwatch measures the interval."]]},{"title":"Liftillion","path":"/liftillion/","cover":"/arcade/liftillion/gymkrillion-panda.webp","source":"https://gymkrillion.online","entry":"/play-lift/","hook":"Know the part before naming the lift","drill":[["parts","Which term names a removable load?","Plate","Press","0","A plate is an object. A press describes a movement."],["surface","Which word describes a place to lift?","Collar","Platform","1","A platform describes the surface beneath the equipment."]]},{"title":"Doomsday Quiz","path":"/doomsday-quiz/","cover":"/arcade/doomsday-quiz/doomsdayquiz-flight.webp","source":"https://doomsdayquiz.games","entry":"/play/","hook":"Turn a familiar clue into a precise name","drill":[["name","A clue asks who plays the role. Which kind of answer fits?","Performer","Character","0","Look for the name in the cast list."],["format","The question asks for a team. Enter what?","A film title","The team name","1","Read the noun that follows which."]]}],host=location.hostname,home=()=>location.pathname==='/',select=s=>document.querySelector(s)
+ const data=[{"title":"Kpop Krillion","path":"/kpop-krillion/","cover":"/arcade/kpop-krillion/noillirk-kpop-krillion-cover.webp","source":"https://kpopkrillion.app","entry":"/practice/","hook":"Rare answers and the 300 point test","drill":[["First round","Which adds up to 300?","Six 50 point picks","Four 60 point picks","0","Six times 50 makes 300. Four times 60 gives 240."],["Tradeoff","You have 225. Which single award brings you to 300?","60","75","1","The gap is 75. A 60 point pick takes you to 285."]]},{"title":"Siege Krillion","path":"/siege-krillion/","cover":"/winter/noillirk-siege-krillion-cover.webp","source":"https://siegekrillion.net","entry":"/partner/","hook":"The score desk"},{"title":"Gym Krillion","path":"/gym-krillion/","cover":"/arcade/gym-krillion/gymkrillion-cat.webp","source":"https://gymkrillion.online","entry":"/play/","hook":"Identify the item before you type","drill":[["gear","Which word names something that holds a kit?","Gym bag","Locker room","0","A bag travels with the player. A locker room is a place."],["time","Which answer names an instrument, rather than a duration?","One minute","Stopwatch","1","A stopwatch measures the interval."]]},{"title":"Liftillion","path":"/liftillion/","cover":"/arcade/liftillion/gymkrillion-panda.webp","source":"https://gymkrillion.online","entry":"/play-lift/","hook":"Know the part before naming the lift","drill":[["parts","Which term names a removable load?","Plate","Press","0","A plate is an object. A press describes a movement."],["surface","Which word describes a place to lift?","Collar","Platform","1","A platform describes the surface beneath the equipment."]]},{"title":"Doomsday Quiz","path":"/doomsday-quiz/","cover":"/arcade/doomsday-quiz/doomsdayquiz-flight.webp","source":"https://doomsdayquiz.games","entry":"/play/","hook":"Turn a familiar clue into a precise name","drill":[["name","A clue asks who plays the role. Which kind of answer fits?","Performer","Character","0","Look for the name in the cast list."],["format","The question asks for a team. Enter what?","A film title","The team name","1","Read the noun that follows which."]]}],host=location.hostname,home=()=>location.pathname==='/',select=s=>document.querySelector(s)
  const el=(tag,c,html)=>{const x=document.createElement(tag);x.className=c;x.innerHTML=html;return x}
  const links=data.map(g=>'<a href="'+g.path+'">'+g.title+'</a>').join('')
  const cards=data.map(g=>'<a href="'+g.path+'"><img loading="lazy" width="160" height="90" alt="'+g.title+' game cover" src="'+g.cover+'"><span><b>'+g.title+'</b><small>'+g.hook+'</small></span><span aria-hidden="true">↗</span></a>').join('')
@@ -30,11 +30,20 @@
  news.querySelector('.arc-track').append(group,twin)
  if(old){old.hidden=true;old.style.setProperty('display','none','important');old.before(news)}
  else (select('.arc-extra')||bar).after(news)
- const b=news.querySelector('button')
- b.onclick=()=>{let paused=news.classList.toggle('arc-pause');b.textContent=paused?'▶':'Ⅱ';b.setAttribute('aria-label',paused?'Resume updates':'Pause updates')}
+
+
  }
  if(!home())select('.arc-news')?.remove()
  }
+ // The home app captures clicks before they reach injected controls.
+ window.addEventListener('click',e=>{
+ const b=e.target.closest?.('.arc-news > button')
+ if(!b)return
+ const news=b.parentElement
+ const paused=news.classList.toggle('arc-pause')
+ b.textContent=paused?'▶':'Ⅱ'
+ b.setAttribute('aria-label',paused?'Resume updates':'Pause updates')
+ },true)
  let pending=false
  function schedule(){if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;update()})}}
  update()
