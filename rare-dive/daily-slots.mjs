@@ -1,4 +1,4 @@
-import { make } from './data.mjs?v=20261223';
+import { make } from './data.mjs?v=20261224';
 
 // UTC 日期与原题单从 1 开始的题位。分档为本站编辑估计。
 export const dailySlots = {
@@ -98,5 +98,13 @@ export const dailySlots = {
       "newton|newtons:10;watt|watts:10;joule|joules:10;volt|volts:30;hertz:30;pascal|pascals:30;ohm|ohms:30;degree Celsius|degrees Celsius|celsius:30;tesla|teslas:60;coulomb|coulombs:60;farad|farads:60;weber|webers:60;henry|henries|henrys:85;siemens:85;becquerel|becquerels:85;gray|grays:85;sievert|sieverts:100"),
     7: make("rd261223-diamond", "Name one of the nine defensive positions on a baseball field. Use a standard position name or abbreviation.", "SPORT",
       "Pitcher|P|starting pitcher|relief pitcher:10;Catcher|C:10;First baseman|first base|1B|1st base|firstbaseman|1st baseman:30;Shortstop|short stop|SS:30;Second baseman|second base|2B|2nd base|2nd baseman:60;Third baseman|third base|3B|3rd base|3rd baseman:60;Center fielder|centre fielder|center field|centre field|CF|centerfielder:60;Left fielder|left field|LF|leftfielder:85;Right fielder|right field|RF|rightfielder:100"),
+  },
+  '2026-12-24': {
+    1: make("rd261224-flightless", "Name a naturally flightless bird, living or extinct. Recognizable bird groups count. Leave out domestic breeds.", "ANIMALS",
+      "Ostrich|ostriches|common ostrich|Somali ostrich:10;Penguin|penguins|emperor penguin|king penguin|little penguin|Adelie penguin|African penguin|gentoo penguin:10;Emu|emus:10;Kiwi|kiwis|kiwi bird|brown kiwi|great spotted kiwi:30;Dodo|dodos|dodo bird:30;Cassowary|cassowaries|southern cassowary|northern cassowary|dwarf cassowary:30;Rhea|rheas|greater rhea|lesser rhea:60;Moa|moas|giant moa:60;Kākāpō|owl parrot:60;Great auk|great auks:60;Elephant bird|elephant birds:85;Takahē|South Island takahe|notornis:85;Weka|woodhen|wood hen|maori hen:85;Flightless cormorant|Galapagos cormorant|Galapagos flightless cormorant:85;Inaccessible Island rail|Inaccessible rail:100;Guam rail|koko:85;Campbell teal|Campbell Island teal:85;Auckland teal|Auckland Island teal:85;Rodrigues solitaire|Rodrigues Island solitaire:85;Titicaca grebe|Titicaca flightless grebe:85;Tasmanian nativehen|Tasmanian native hen:85;Steamer duck|flightless steamer duck|Falkland steamer duck|Fuegian steamer duck:60"),
+    3: make("rd261224-border", "Which country meets Russia on land? Include the Kaliningrad region and exclude sea-only borders.", "GEOGRAPHY",
+      "China|PRC|peoples republic of china:10;Ukraine:10;Finland:10;Mongolia:30;Kazakhstan|Kazakstan:30;Belarus|Byelorussia:30;Poland:60;Norway:60;North Korea|DPRK|democratic peoples republic of korea:60;Georgia|republic of georgia:60;Estonia:85;Lithuania:85;Latvia:85;Azerbaijan|Azerbaijan Republic:100"),
+    6: make("rd261224-burton", "Name a theatrical feature directed by Tim Burton and first released from 1985 through 1999. Exclude films he only produced.", "MOVIES",
+      "Beetlejuice|beetlejuice 1988:10;Edward Scissorhands|edward scissor hands:10;Batman|batman 1989:30;Batman Returns|batman returns 1992:30;Sleepy Hollow|sleepy hollow 1999:60;Mars Attacks!|mars attacks:60;Pee-wee's Big Adventure|peewees big adventure:85;Ed Wood|ed wood 1994:100"),
   },
 };
