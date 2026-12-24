@@ -2,6 +2,26 @@ import { records } from './bank.mjs';
 
 // Only replace scheduled UTC slots after the original shuffle. Numeric practice seeds stay unchanged.
 const dailyRecords = {
+  '2026-12-25': {
+  "3": [
+    1924,
+    "The first Winter Olympic Games took place in Chamonix, France. What year was it?",
+    "The competition originally went by the name International Winter Sports Week.",
+    "https://www.olympedia.org/editions/29"
+  ],
+  "4": [
+    1911,
+    "In which year did Marie Curie receive the Nobel Prize in Chemistry?",
+    "Her chemistry prize followed the physics prize she shared in 1903.",
+    "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+  ],
+  "6": [
+    2016,
+    "In what year did Rio de Janeiro host the Summer Olympics?",
+    "These were the first Olympic Games held in South America.",
+    "https://www.olympedia.org/editions/59"
+  ]
+},
   '2026-12-24': {
   "0": [
     1955,
