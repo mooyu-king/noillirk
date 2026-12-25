@@ -1,4 +1,4 @@
-import { make } from './data.mjs?v=20261225';
+import { make } from './data.mjs?v=20261226';
 
 // UTC 日期与原题单从 1 开始的题位。分档为本站编辑估计。
 export const dailySlots = {
@@ -114,5 +114,13 @@ export const dailySlots = {
       "Ice hockey|hockey|icehockey:10;Figure skating|figure skate:10;Curling:10;Alpine skiing|alpine ski|downhill skiing:30;Snowboard|snowboarding:30;Ski jumping|ski jump:30;Bobsleigh|bobsled|bobsledding:30;Biathlon:60;Speed skating|long track speed skating|speedskating:60;Luge:60;Cross-country skiing|xc skiing|cross country ski:60;Freestyle skiing|freestyle ski:85;Skeleton:85;Short track speed skating|short track|short track skating:85;Nordic combined|nordic combination:85;Ski mountaineering|skimo|ski mountaineer:100"),
     6: make("rd261225-europe", "Pick an EU member whose usual short English name ends with the two letters IA.", "GEOGRAPHY",
       "Austria|Republic of Austria:10;Romania:10;Croatia|Republic of Croatia:30;Bulgaria|Republic of Bulgaria:30;Czechia|Czech Republic:60;Estonia|Republic of Estonia:60;Latvia|Republic of Latvia:60;Lithuania|Republic of Lithuania:85;Slovakia|Slovak Republic:85;Slovenia|Republic of Slovenia:100"),
+  },
+  '2026-12-26': {
+    1: make("rd261226-books", "Which children’s book was published under the name Dr. Seuss? Give a title.", "BOOKS",
+      "The Cat in the Hat|cat in the hat:10;Green Eggs and Ham|green eggs & ham:10;How the Grinch Stole Christmas|the grinch:10;The Lorax|lorax:30;Horton Hears a Who|horton hears a who!:30;Oh the Places Youll Go|oh the places you will go:30;One Fish Two Fish Red Fish Blue Fish|1 fish 2 fish red fish blue fish|one fish two fish:60;Fox in Socks:60;Hop on Pop:60;The Cat in the Hat Comes Back|cat in the hat comes back:60;Horton Hatches the Egg:60;Dr Seuss ABC|dr seuss s abc:85;The Sneetches and Other Stories|the sneetches:85;Yertle the Turtle and Other Stories|yertle the turtle:85;The Foot Book|foot book:85;The Butter Battle Book|butter battle book:85;If I Ran the Zoo:85;Thidwick the Big Hearted Moose|Thidwick:100"),
+    5: make("rd261226-thai", "Which Thai dish might you order at a restaurant? Soups, salads and desserts count.", "FOOD",
+      "Pad Thai|phat thai|padthai:10;Green curry|thai green curry|gaeng keow wan:10;Tom yum|tom yum goong|tom yam|tom yum soup:10;Red curry|thai red curry|gaeng phet:30;Mango sticky rice|khao niao mamuang|sticky rice with mango:30;Pad see ew|pad see ew noodles|phat si io|pad si ew:30;Drunken noodles|pad kee mao|pad ki mao:60;Papaya salad|green papaya salad|som tam|som tum:60;Massaman curry|massaman|matsaman:60;Panang curry|panang|phanaeng:60;Tom kha gai|tom kha|thai coconut soup:60;Thai fried rice|khao pad|khao phat:60;Pad kra pao|pad krapow|pad kaprao|thai basil chicken|pad ka pow:85;Larb|laab|laap:85;Chicken satay|satay|gai satay:85;Yellow curry|thai yellow curry:85;Khao soi|kao soi:85;Boat noodles|kuay teow ruea:100"),
+    7: make("rd261226-ing", "Give the English name of a Summer Olympic sport or discipline ending in ING. Use the Paris 2024 programme.", "SPORTS",
+      "Swimming:10;Marathon swimming:85;Artistic swimming|synchronized swimming:60;Boxing:10;Cycling:10;Road cycling:30;Track cycling:60;Mountain biking:60;BMX racing:85;Diving:30;Rowing:30;Wrestling|freestyle wrestling|greco roman wrestling:30;Sailing:60;Shooting:60;Fencing:60;Weightlifting|weight lifting:60;Skateboarding|skate boarding:85;Surfing:85;Sport climbing|climbing:85;Breaking|breakdancing:100"),
   },
 };
