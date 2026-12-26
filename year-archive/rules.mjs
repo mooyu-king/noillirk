@@ -2,6 +2,26 @@ import { records } from './bank.mjs';
 
 // Only replace scheduled UTC slots after the original shuffle. Numeric practice seeds stay unchanged.
 const dailyRecords = {
+  '2026-12-27': {
+  "1": [
+    1886,
+    "Which year did President Grover Cleveland dedicate the Statue of Liberty in New York Harbor?",
+    "The ceremony took place on October 28.",
+    "https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm"
+  ],
+  "3": [
+    1964,
+    "In what year did Tokyo host the Summer Olympics for the first time?",
+    "It was the first Olympic Games held in Asia.",
+    "https://www.olympics.com/ioc/news/tokyo-1964-japan-showcases-rebirth-and-resilience"
+  ],
+  "5": [
+    1877,
+    "In what year was the first Wimbledon lawn tennis championship played?",
+    "The only event was gentlemen’s singles.",
+    "https://www.wimbledon.com/en_GB/about/history/1870s"
+  ]
+},
   '2026-12-26': {
   "4": [
     1931,
@@ -79,7 +99,7 @@ export function draw(seed) {
     [deck[i], deck[j]] = [deck[j], deck[i]];
   }
   const slots = Object.hasOwn(dailyRecords, seed) ? dailyRecords[seed] : null;
-  const fixes=seed==='2026-12-26'?{"0":1989,"1":2021,"3":1066}:{};
+  const fixes=seed==='2026-12-27'?{"0":1912,"4":1914}:seed==='2026-12-26'?{"0":1989,"1":2021,"3":1066}:{};
   return deck.slice(0,7).map((record,index)=>slots?.[index]??records.find(r=>r[0]===fixes[index])??record);
 }
 
